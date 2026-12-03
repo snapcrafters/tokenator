@@ -3,7 +3,6 @@ repos:
   - name: alacritty
   - name: android-studio
   - name: android-studio-canary
-  - name: audacity
   - name: axel
   - name: codespell
   - name: cumulonimbus
@@ -39,6 +38,15 @@ repos:
       - name: "2"
         branch: "2"
         environment: "2 Branch"
+
+  - name: audacity
+    tracks:
+      - name: latest
+        branch: candidate
+        environment: "Candidate Branch"
+      - name: "3"
+        branch: "3"
+        environment: "3 Branch"
 
   - name: ffmpeg-2204-sdk
     snaps:
