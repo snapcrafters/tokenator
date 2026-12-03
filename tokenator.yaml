@@ -9,6 +9,7 @@ repos:
   - name: ddgr
   - name: discord
   - name: eclipse
+  - name: flightgear
   - name: get-iplayer
   - name: ghvmctl
   - name: inadyn
